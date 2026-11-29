@@ -9,7 +9,7 @@ Open the app: **https://carlog.bizkonic.com/**
 - **Android:** open the link in Chrome, tap ⋮, then **Install app** (or **Add to Home screen**).
 
 No account is needed. Your log and receipt photos are saved on your phone only, and the app works without a signal.
-Use **Month settings → Save backup** now and then to keep a copy or move it to a new phone.
+Now and then, open **Month settings** and tap **Save backup** to keep a copy or move it to a new phone.
 
 ## Every month
 1. Each working day: enter the start and end odometer; the distance is calculated. Add parking receipts (amount + photo).
@@ -19,8 +19,8 @@ Use **Month settings → Save backup** now and then to keep a copy or move it to
 ---
 
 ## Journal des dépenses automobile
-Ouvrez le lien dans Safari (iPhone : Partager → Sur l'écran d'accueil) ou Chrome (Android : ⋮ → Installer l'application). Aucun compte requis; les données restent sur votre téléphone.
+Ouvrez le lien dans Safari (sur iPhone, touchez Partager puis Sur l'écran d'accueil) ou dans Chrome (sur Android, ouvrez le menu puis Installer l'application). Aucun compte requis; les données restent sur votre téléphone.
 
 ---
 
-Developed by Alex Rajabi · [Bizkonic](https://bizkonic.com/)
+Developed by Alex Rajabi for [Bizkonic](https://bizkonic.com/)
